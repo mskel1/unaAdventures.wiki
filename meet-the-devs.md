@@ -11,4 +11,11 @@ contact
 
 ### Meghan
 
+Github profile: https://github.com/mskel1
+
+Majors: Accounting and CIS
+
+contact
+- email: mskelton1@una.edu
+
 ### Rachel
