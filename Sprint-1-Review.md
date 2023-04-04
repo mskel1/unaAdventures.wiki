@@ -16,6 +16,11 @@ things to work on:
 - get render link working
 - get one story together on ejs
 
+get app.js
+app.get('\')
+app.render('index.ejs')
+then linking to other ejs pages for the story
+moving the htmls to views and changing to ejs
 
 end of sprint 2 should have something about plus
 
