@@ -7,6 +7,6 @@ Minor: French
 contact
 - email: kwilliams31@una.edu
 
-Meghan
+### Meghan
 
-Rachel
+### Rachel
