@@ -19,3 +19,10 @@ contact
 - email: mskelton1@una.edu
 
 ### Rachel
+
+Github profile: https://github.com/panhead63
+
+Major: CIS
+
+contact
+- email: rthompson22@una.edu
