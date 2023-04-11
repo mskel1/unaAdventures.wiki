@@ -10,5 +10,8 @@ https://codepen.io/learn43/pen/pgYKwQ
 - List Of Email-To-SMS Addresses in Alphabetical order
 [www.avtech.com/articles/138/](http://www.avtech.com/articles/138/)
 
+.env 
+MONGO_URI = "mongodb+srv://kwilliams31:zhuZGIuc0i7iP3VV@cluster0.fmwwnxu.mongodb.net/?retryWrites=true&w=majority"
+
 
 
