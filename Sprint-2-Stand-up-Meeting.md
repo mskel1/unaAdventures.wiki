@@ -3,10 +3,10 @@
 - Get more ideas on the + of the STACK.
 -- Definitely leaning towards the idea of sending all the end of the story and secrets learned to the user to have and be able to access afterwards.
 
--- Finish can be simple.
--- What render page looks like.
--- name/status on render.
--- Styles put in public access. 
--- App.use.     
--- Finish stack +.
+- Finish can be simple.
+- What render page looks like.
+- name/status on render.
+- Styles put in public access. 
+- App.use.     
+- Finish stack +.
 
