@@ -9,4 +9,6 @@
 - Styles put in public access. 
 - App.use.     
 - Finish stack +.
+- Edit the readMe to include the full story desc of why we need the game.
+- Instead of update and delete make it a status.
 
