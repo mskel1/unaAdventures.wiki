@@ -1,1 +1,4 @@
 - Look at the Romeo page for the outline for the next Review.
+- Add the public/status to the styles sheet to make it public.
+- Get more ideas on the + of the STACK.
+-- Definitely leaning towards the idea of sending all the end of the story and secrets learned to the user to have and be able to access afterwards.
