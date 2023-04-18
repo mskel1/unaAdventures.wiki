@@ -54,4 +54,9 @@ others to look at
 Lauren's group, login page
  - search for item in db?
 
+javascriptbook.com (probably linked in 376)
+filtering, searching, sorting
+jquery (listking) link: https://javascriptbook.com/code/c07/
+events
+
 
