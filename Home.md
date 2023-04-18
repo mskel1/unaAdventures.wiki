@@ -15,14 +15,14 @@ So that I can unlock a campus secret
 Basic setup
 a campus life choose your own adventure app
 choose pictures each time to create the story, will have three levels
-display the full story at the end for the user to see??
+display the full story at the end for the user to see?
 Useful links
-Project board https://github.com/users/mskel1/projects/1
-Wiki page https://github.com/mskel1/unaAdventures/wiki
-recources and references https://github.com/mskel1/unaAdventures/wiki/Reources-References
-meet our team https://github.com/mskel1/unaAdventures/wiki/meet-the-devs
-Github pages https://mskel1.github.io/unaAdventures/
-story example
+- Project board https://github.com/users/mskel1/projects/1
+- Wiki page https://github.com/mskel1/unaAdventures/wiki
+- recources and references https://github.com/mskel1/unaAdventures/wiki/Reources-References
+- meet our team https://github.com/mskel1/unaAdventures/wiki/meet-the-devs
+- Github pages https://mskel1.github.io/unaAdventures/
+- story example
 
 Choose a place to visit on campus
 
