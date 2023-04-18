@@ -25,7 +25,7 @@ as a student
 i want to know where i can park
 so that i wont get a ticket
 
- - link to code in readme for examples, see how it works
+ - link to code in readme for examples, see how it works, permalink
  - dual setup: behind the scenes: readme, present from there
  - embellish, emojis, maybe create a logo?
 
