@@ -1,6 +1,6 @@
 # How to view the database structure
 
-**Database name**: unaAdventues
+**Database name**: unaAdventures
 
 **Collection name**: user-info
 - username 
