@@ -12,6 +12,9 @@
 
 4/18/23
 
+Has links to each product in the wiki of romeo
+https://github.com/barrycumbie/crispy-sniffle-romeo/wiki/Sprint-02-Reflection
+
 Things to update:
 
 bootstrap, adding to ejs talk w/ him 
@@ -54,16 +57,16 @@ dev vs production or link to certain issue branches
 
 ## others to look at
 
-Lauren's group, login page
+# Lauren's group, login page
  - search for item in db?
 
-mobile ordering 
+# mobile ordering 
 
-buttons for each input, insert that value into
-jquery click, update div to have that text
-them submit and it adds t db
+* buttons for each input, insert that value into
+* jquery click, update div to have that text
+* them submit and it adds t db
 
--- javascriptbook.com (probably linked in 376)
+### javascriptbook.com (probably linked in 376)
 
 filtering, searching, sorting link: https://javascriptbook.com/code/c12/
 
@@ -71,20 +74,20 @@ jquery (listking) link: https://javascriptbook.com/code/c07/
 
 events 
 
-wisesinmun (prototype figma) https://github.com/hadik10/wisesinmun
+# wisesinmun (prototype figma) https://github.com/hadik10/wisesinmun
 
--login and register
-figma wireframe tool, uses react
+* login and register
+* figma wireframe tool, uses react
 
 2 mirror apps, figma just prototype 
 then at some point connect to other that has the CRUD
 
 dropdown can view certain entries
 
-Shoe horn
-tags in the about page
-card for each tpye of shoe, then shows like a note field
-also using a login
+# Shoe horn
+* tags in the about page
+* card for each tpye of shoe, then shows like a note field
+* also using a login
 
 
 
