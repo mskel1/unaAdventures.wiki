@@ -1,9 +1,0 @@
-- Placeholder instead of value for the name entry box.
-- Change from "add your name to the database" to like "new" or "get started".
-- Make an issue for the name to pop up immediately rather than having to refresh.
-- Make an issue for clicking the option and hiding the previous question.
-- Make a button go back to the first page. -> give options for where it goes.
-- Make more prompts for starting the game.
-- Add some controls "pause, go back, quit, etc.".
-- Make an issue for how to add in all the secrets and randomize them out.
-- Add in some bootstrap. -> chat with him to get the bootstrap working within EJS.
