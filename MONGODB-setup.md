@@ -22,12 +22,5 @@
 
 
 
-"_id":"$oid":"64419912c400f79a9693abb8"
-"name":"kris"
-"secrets":
-0: "park anywhere after 4:30"
-1: "there is a silent floor in the library"
-2: "some vending machines use your manecard"
-
 ![Screenshot (703)](https://user-images.githubusercontent.com/111464160/233485435-22dc7766-039e-4e1b-b869-ebafb4697f63.png)
 
