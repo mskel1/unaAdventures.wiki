@@ -4,4 +4,6 @@
 
 - Everything redirect and refreshes when desired buttons are clicked 
 
-- working on getting readMe updated and adding a few more styles to the page, possibilt nav bar instead of buttons
+- working on getting readMe updated and adding a few more styles to the page, possibile nav bar instead of buttons
+
+- have a few issues on what we would want to have done in the future 'sprint 4'
