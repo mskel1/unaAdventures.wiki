@@ -7,8 +7,9 @@
 - secrets
     
 
+![mongosetup](https://user-images.githubusercontent.com/111464160/234989438-c552bf79-8718-4f85-bb82-184b76f01d55.png)
 
-![dbsetup](https://user-images.githubusercontent.com/111464160/232890852-2fec3ed1-62da-4b97-8943-dedfd530fb80.png)
+
 
 
 - username 
